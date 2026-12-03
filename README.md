@@ -74,15 +74,31 @@ This repository may include experiments, study notes, practical examples, and re
 
 ## 📁 Repository Structure
 
+Currently, this repository keeps a minimal structure focused on documentation.
+
 ```text
 test/
-├── README.md
-├── notes/
-├── experiments/
-└── resources/
+└── README.md
 ```
 
-*The repository structure will evolve as new topics and experiments are introduced.*
+*Additional files and directories will be introduced as the learning journey evolves and new practical experiments require them.*
+
+## 🤝 Collaboration & Contributions
+
+Although this is a personal learning repository, collaboration is an important part of the learning process.
+
+Working with other contributors provides an opportunity to understand how software development teams communicate, review changes, and maintain projects.
+
+The collaboration workflow includes:
+
+1. **Discuss:** Use GitHub Issues to suggest improvements and discuss ideas.
+2. **Branch:** Create a dedicated branch for each contribution.
+3. **Contribute:** Make changes and document improvements.
+4. **Submit:** Open a Pull Request describing the proposed changes.
+5. **Review:** Exchange feedback and suggestions with other contributors.
+6. **Merge:** Integrate approved improvements into the main branch.
+
+The goal is to learn not only how to use GitHub independently, but also how to collaborate effectively with other developers.
 
 ## 💡 Philosophy
 
